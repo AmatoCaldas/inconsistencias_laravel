@@ -114,7 +114,7 @@ Durante o desenvolvimento deste projeto, foram utilizadas as seguintes ferrament
 1. **Clone o repositório**
 
     ```bash
-    git clone [url-do-repositorio]
+    git clone https://github.com/AmatoCaldas/inconsistencias_laravel
     cd inconsistencias_laravel
     ```
 
