@@ -1,0 +1,168 @@
+# ===================================
+# Laravel Framework & PHP
+# ===================================
+
+# PHPUnit & Testing
+/.phpunit.cache
+.phpunit.result.cache
+/coverage/
+
+# Framework cache & storage
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/storage/logs/*.log
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/bootstrap/cache/*
+
+# Vendor dependencies
+/vendor
+
+# ===================================
+# Environment & Configuration
+# ===================================
+
+# Environment files (CONTÊM CHAVES SENSÍVEIS)
+.env
+.env.backup
+.env.production
+.env.local
+.env.testing
+
+# Laravel configuration
+.phpactor.json
+Homestead.json
+Homestead.yaml
+/auth.json
+
+# ===================================
+# Development Tools & IDEs
+# ===================================
+
+# Fleet
+/.fleet
+
+# IntelliJ / PhpStorm
+/.idea
+
+# Nova
+/.nova
+
+# VS Code
+/.vscode
+
+# Zed
+/.zed
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ===================================
+# Node.js & Frontend
+# ===================================
+
+# Dependencies
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+package-lock.json
+yarn.lock
+
+# Build artifacts
+/public/mix-manifest.json
+
+# ===================================
+# Database Files
+# ===================================
+
+# SQLite databases (para trabalho acadêmico)
+*.sqlite
+*.sqlite3
+*.db
+database/*.sqlite
+database/*.db
+
+# Database dumps
+*.sql
+*.dump
+
+# ===================================
+# API Keys & Sensitive Data
+# (IMPORTANTE PARA SUBMISSÃO DE TRABALHO)
+# ===================================
+
+# Arquivos com chaves de API
+api_keys.txt
+ministerio_api_key.txt
+secrets.txt
+credentials.json
+.secrets/
+
+# Certificados
+*.pem
+*.key
+*.crt
+*.cer
+
+# ===================================
+# Logs & Temporary Files
+# ===================================
+
+# Application logs
+laravel.log
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+/tmp/
+
+# ===================================
+# Operating System
+# ===================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+
+# ===================================
+# Backup & Archive Files
+# ===================================
+
+*.bak
+*.backup
+*.old
+*.zip
+*.tar.gz
+*.rar
+
+# ===================================
+# Keep Essential Structure
+# ===================================
+
+# Manter estrutura de pastas vazias
+!/storage/app/.gitkeep
+!/storage/framework/.gitkeep
+!/storage/logs/.gitkeep
+!/bootstrap/cache/.gitkeep
+
+# Manter exemplos de configuração
+!.env.example
